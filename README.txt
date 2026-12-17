@@ -1,14 +1,16 @@
-RM shop - prototype 1
-=====================
-Open index.html in a browser to preview the storefront.
+RM shop — النسخة الثانية (واجهة أولية)
 
-This is a front-end prototype only:
-- Product prices and products are examples, not real offers.
-- Cart works locally in the browser.
-- No customer accounts, database, order processing, or real payment integration yet.
+المحتويات:
+- index.html: واجهة متجر عربية RTL متجاوبة.
+- README.txt: هذا الملف.
 
-Next development stages:
-1. Confirm product categories, exact offers, and prices.
-2. Add a secure backend, customer accounts, and admin dashboard.
-3. Add order workflow and an appropriate payment method for Algeria.
-4. Deploy and connect a domain.
+النشر:
+1) استبدل index.html القديم بهذا الملف في جذر مستودع GitHub.
+2) اترك GitHub Pages على main / (root).
+3) انتظر اكتمال النشر وافتح رابط Pages.
+
+مهم جداً:
+هذه واجهة Front-end تجريبية فقط. السلة والطلب يعملان محلياً في المتصفح، ولا تُرسل الطلبات إلى إدارة المتجر ولا يوجد دفع حقيقي أو تحقق آلي أو حسابات مستخدمين أو لوحة إدارة.
+قبل استقبال أموال أو بيانات زبائن، يلزم بناء خادم آمن وقاعدة بيانات، وربط مزود دفع/تحقق مناسب. لا تضع كلمات مرور الحسابات أو معلومات CCP/BaridiMob السرية في HTML أو GitHub. اعرض بيانات الدفع بعد مراجعة الطلب من خلال نظام خلفي آمن.
+استخدم فقط أكواد/منتجات وحسابات تملك حق بيعها، وتحقق من شروط المنصات بشأن نقل الحسابات.
+الأسعار حالياً غير محددة (0/حسب الباقة) ولا تمثل عروضاً حقيقية.
