@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RM shop | متجر الألعاب الرقمي</title>
+<style>
+:root{--bg:#090b12;--panel:#121725;--panel2:#192235;--text:#f5f7fb;--muted:#9ba8bd;--accent:#8b5cf6;--accent2:#22d3ee;--line:#263148}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#28204b 0,transparent 38%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#090b12eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.wrap{max-width:1160px;margin:auto;padding:0 20px}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:25px;font-weight:900;letter-spacing:.3px}.logo span{color:var(--accent2)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:14px}.cartbtn,.primary{border:0;border-radius:12px;padding:12px 17px;background:linear-gradient(120deg,var(--accent),#6544d6);color:white;font-weight:bold;cursor:pointer}
+.hero{padding:66px 0 46px;display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center}
+.eyebrow{color:var(--accent2);font-size:13px;font-weight:bold}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.2;margin:14px 0}.hero p{color:var(--muted);line-height:1.9;max-width:590px}.heroart{min-height:255px;border:1px solid #40356c;border-radius:25px;background:linear-gradient(145deg,#251b48,#111a2a 65%);display:grid;place-items:center;font-size:90px;box-shadow:0 25px 80px #0007}
+.stats{display:flex;gap:22px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-top:24px}.stats b{color:white}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:22px 0}.sectionhead h2{margin:0;font-size:25px}.sectionhead p{margin:7px 0 0;color:var(--muted);font-size:13px}
+.tools{display:flex;gap:10px;margin:20px 0;flex-wrap:wrap}.tools input,.tools select{background:var(--panel);border:1px solid var(--line);color:white;border-radius:11px;padding:12px 14px;min-width:180px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-bottom:65px}.product{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:.2s}.product:hover{transform:translateY(-4px);border-color:#7560bd}
+.art{height:135px;display:grid;place-items:center;font-size:52px;background:linear-gradient(135deg,#28214a,#12263b)}.pbody{padding:15px}.tag{font-size:11px;color:var(--accent2)}.pbody h3{font-size:16px;margin:8px 0}.desc{color:var(--muted);font-size:12px;min-height:34px;line-height:1.6}.price{font-size:19px;font-weight:bold;margin:13px 0}.price small{font-size:11px;color:var(--muted);font-weight:normal}.add{width:100%;border:1px solid #6552a9;background:#30245a;color:white;border-radius:10px;padding:10px;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}
+.drawer{position:fixed;inset:0;background:#0009;z-index:10;display:none}.drawer.open{display:block}.cartpanel{position:absolute;left:0;top:0;height:100%;width:min(420px,92vw);background:#101725;padding:22px;overflow:auto}.carttop{display:flex;justify-content:space-between;align-items:center}.cartitem{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:13px 0;gap:10px}.close{background:none;color:white;border:0;font-size:24px;cursor:pointer}.total{font-size:20px;font-weight:bold;margin:20px 0}.empty{color:var(--muted);padding:35px 0;text-align:center}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr}.heroart{min-height:160px}.navlinks{display:none}}
+@media(max-width:480px){.grid{grid-template-columns:1fr 1fr;gap:9px}.pbody{padding:10px}.art{height:100px}.pbody h3{font-size:13px}.desc{font-size:11px}.wrap{padding:0 13px}.hero{padding-top:40px}}
+</style></head>
+<body>
+<header><div class="wrap nav"><div class="logo">RM <span>shop</span></div><nav class="navlinks"><a>الرئيسية</a><a>الألعاب والاشتراكات</a><a>من نحن</a></nav><button class="cartbtn" onclick="openCart()">🛒 السلة <b id="count">0</b></button></div></header>
+<main class="wrap">
+<section class="hero"><div><div class="eyebrow">متجرك الرقمي في الجزائر 🇩🇿</div><h1>عالم الألعاب<br><span style="color:var(--accent2)">بين يديك</span></h1><p>اكتشف بطاقات الألعاب والاشتراكات الرقمية في مكان واحد. تصفح المنتجات وأضف ما تريد إلى سلتك بسهولة.</p><button class="primary" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">تسوق الآن ←</button><div class="stats"><span>💳 <b>أسعار بالدينار</b></span><span>🎮 <b>منتجات رقمية</b></span><span>🇩🇿 <b>للسوق الجزائري</b></span></div></div><div class="heroart">🎮</div></section>
+<section id="products"><div class="sectionhead"><div><h2>اكتشف المنتجات</h2><p>هذه منتجات تجريبية لتصميم المتجر، وليست عروض بيع فعلية بعد.</p></div></div>
+<div class="tools"><input id="search" placeholder="ابحث عن منتج..." oninput="render()"><select id="category" onchange="render()"><option value="الكل">كل الفئات</option><option>PlayStation</option><option>Xbox</option><option>Steam</option><option>بطاقات</option></select></div>
+<div class="grid" id="grid"></div></section>
+</main><footer><div class="wrap">© 2026 RM shop — نموذج أولي قيد التطوير. لا توجد مدفوعات حقيقية في هذه النسخة.</div></footer>
+<div class="drawer" id="drawer" onclick="if(event.target===this)closeCart()"><aside class="cartpanel"><div class="carttop"><h2>سلة المشتريات</h2><button class="close" onclick="closeCart()">×</button></div><div id="items"></div><div class="total" id="total"></div><p style="color:var(--muted);font-size:12px">إتمام الطلب والدفع الإلكتروني سيُضافان بعد إعداد نظام الطلبات ووسيلة دفع مناسبة.</p></aside></div>
+<script>
+const products=[
+{id:1,name:"PlayStation Plus Essential",cat:"PlayStation",icon:"🎮",desc:"اشتراك PlayStation — مثال تجريبي",price:2500},
+{id:2,name:"Xbox Game Pass",cat:"Xbox",icon:"🟩",desc:"اشتراك Xbox — مثال تجريبي",price:3200},
+{id:3,name:"Steam Wallet",cat:"Steam",icon:"🖥️",desc:"بطاقة رصيد Steam — مثال تجريبي",price:1800},
+{id:4,name:"بطاقة Google Play",cat:"بطاقات",icon:"▶️",desc:"بطاقة رقمية — مثال تجريبي",price:1500},
+{id:5,name:"PlayStation Store",cat:"PlayStation",icon:"🔵",desc:"بطاقة متجر PlayStation — مثال تجريبي",price:2200},
+{id:6,name:"Xbox Gift Card",cat:"Xbox",icon:"🟢",desc:"بطاقة Xbox — مثال تجريبي",price:2000},
+{id:7,name:"Steam Gift Card",cat:"Steam",icon:"🎲",desc:"بطاقة Steam — مثال تجريبي",price:1700},
+{id:8,name:"بطاقة ألعاب رقمية",cat:"بطاقات",icon:"🕹️",desc:"منتج رقمي تجريبي",price:1000}
+];let cart=[];
+const money=n=>new Intl.NumberFormat('fr-DZ').format(n)+" دج";
+function render(){let q=document.getElementById('search').value.toLowerCase(),c=document.getElementById('category').value;let list=products.filter(p=>(c==="الكل"||p.cat===c)&&(p.name.toLowerCase().includes(q)||p.cat.toLowerCase().includes(q)));document.getElementById('grid').innerHTML=list.map(p=>`<article class="product"><div class="art">${p.icon}</div><div class="pbody"><div class="tag">${p.cat}</div><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price">${money(p.price)} <small>سعر تجريبي</small></div><button class="add" onclick="add(${p.id})">＋ أضف إلى السلة</button></div></article>`).join('')||'<p>لا توجد نتائج.</p>'}
+function add(id){let p=products.find(x=>x.id===id),old=cart.find(x=>x.id===id);old?old.qty++:cart.push({...p,qty:1});update()}
+function update(){document.getElementById('count').textContent=cart.reduce((s,x)=>s+x.qty,0);document.getElementById('items').innerHTML=cart.length?cart.map(x=>`<div class="cartitem"><span>${x.icon} ${x.name}<br><small style="color:#9ba8bd">${x.qty} × ${money(x.price)}</small></span><button class="close" onclick="removeItem(${x.id})">−</button></div>`).join(''):'<div class="empty">سلتك فارغة حالياً</div>';document.getElementById('total').textContent=cart.length?'المجموع: '+money(cart.reduce((s,x)=>s+x.price*x.qty,0)):''}
+function removeItem(id){cart=cart.filter(x=>x.id!==id);update()}function openCart(){document.getElementById('drawer').classList.add('open')}function closeCart(){document.getElementById('drawer').classList.remove('open')}render();update();
+</script></body></html>
